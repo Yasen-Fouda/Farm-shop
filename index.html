@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Farm Shop</title>
+    <link rel="stylesheet" href="main_style.css">
+</head>
+
+<body>
+    <nav>
+        <h2>Green Farm 🌾</h2>
+        <div>
+            <a href="#home">Home</a>
+            <a href="#products">Products</a>
+            <a href="#eco">Eco</a>
+            <a href="#"><span id="cart">🛒 0</span></a>
+            <button onclick="toggleMode()">🌙</button>
+        </div>
+    </nav>
+    <header id="home">
+        <h1>Welcome to our Farm shop</h1>
+        <p>With every purchase, we support local farming 🌍</p>
+        <p>Plants produce Oxygen, so farming helps with climate change 🪶</p>
+    </header>
+
+    <div class="progress-container">
+        <p>🌍 Community Oxygen Goal: 100g</p>
+        <div class="progress-bar">
+            <div id="progress"></div>
+        </div>
+    </div>
+
+    <section id="products" class="products">
+        <h2>Our Products 🍀</h2>
+        <div class="all">
+            <div class="card">
+                <img src="img/tomato.jpeg" alt="tomatoes">
+                <h3>Fresh Tomatoes</h3>
+                <p>30 EGP / kg</p>
+                <button onclick="buy()" class="pu">Buy</button>
+            </div>
+
+            <div class="card">
+                <img src="img/orange.jpeg" alt="oranges">
+                <h3>Sweet Oranges</h3>
+                <p>20 EGP / kg</p>
+                <button onclick="buy()"class="pu" >Buy</button>
+            </div>
+
+            <div class="card">
+                <img src="img/cucumbers.jpeg" alt="cucumbers">
+                <h3>Green Cucumbers</h3>
+                <p>25 EGP / kg</p>
+                <button onclick="buy()" class="pu">Buy</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="eco" class="eco">
+        <h2>Eco Friendly 🍁</h2>
+        <img src="img/banner.jpeg" alt="farm">
+        <p>we use eco-friendly packaging and reduce plastic</p>
+    </section>
+
+    <script src="main.js"></script>
+</body>
+
+</html>

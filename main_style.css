@@ -1,0 +1,105 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    background-color: rgb(144, 148, 149);
+}
+nav {
+    background-color: rgb(142, 132, 132);
+    color: white;
+    padding: 30px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 0px 10px;
+    font-weight: bold;
+}
+nav a:hover{
+    color: black;
+    /* background-color: white; */
+}
+header{
+    text-align: center;
+    padding: 100px 20px;
+    background: #6a916b;
+}
+.products{
+text-align: center;
+padding: 30px 20px;
+}
+.card {
+    background-color: aquamarine;
+    width: 300px;
+    margin: 10px;
+    padding: 10px;
+    border-radius: 8px;
+}
+.card img{
+    width: 100%;
+    height: 300px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+.all{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    /* gap: 20px; */
+}
+.eco{
+    text-align: center;
+    background-color: beige;
+    padding: 30px 20px;
+}
+.eco img{
+    width: 300px;
+    height: 300px;
+    margin: 10px;
+    border-radius: 10px;
+}
+.pu{
+margin-top: 8px;
+padding: 6px 10px;
+border: none;
+background-color: cornflowerblue;
+color: white;
+border-radius: 8px;
+cursor: pointer;
+}
+.progress-container {
+    text-align: center;
+    margin-top: 20px;
+}
+.progress-bar {
+    width: 60%;
+    height: 20px;
+    background-color: lightgray;
+    margin: auto;
+    border-radius: 20px;
+    overflow: hidden;
+}
+#progress {
+    height: 100%;
+    width: 0%;
+    background-color: green;
+    transition: 0.5s;
+}
+.dark {
+    background-color: #1e1e1e;
+    color: white;
+}
+
+.dark nav {
+    background-color: #333;
+}
+
+.dark .card {
+    background-color: #444;
+}
+.dark .eco{
+    background-color: #6a916b;
+}
