@@ -4,7 +4,11 @@ let oxygenSaved = 0;
 function buy() {
     cartCount++;
     oxygenSaved += 5;
-
+    fetch("/orders", {
+    method: "POST",
+    headers: {"Content-Type": "application/json"},
+    body: JSON.stringify({ cartCount: cartCount, oxygenSaved: oxygenSaved })
+    });
     document.getElementById("cart").innerText = "🛒 " + cartCount;
 
     let percentage = (oxygenSaved / 100) * 100;
