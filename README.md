@@ -1,6 +1,6 @@
 # Farm-shop
 
-Farm shop web app with a Flask backend, containerized with Docker.
+Farm Shop: Flask web app containerized with Docker; CI/CD pipeline with GitHub Actions that builds and pushes the image to Docker Hub
 
 Docker image: https://hub.docker.com/r/yasenf/farm-shop
 
